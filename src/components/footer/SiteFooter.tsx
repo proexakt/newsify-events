@@ -108,7 +108,7 @@ export function SiteFooter() {
       <div className={styles.legal}>
         <div className={styles.leaglerow}>
           <nav aria-label="Rechtliche Informationen">
-            <Link href="newsifynds-team"><BrandText text="NewsifyNDS-Team" /></Link>
+            <Link href="https://newsify-nds.de/newsifynds-team"><BrandText text="NewsifyNDS-Team" /></Link>
             <Link href="https://newsify-nds.de/impressum">Impressum</Link>
             <Link href="https://newsify-nds.de/datenschutz">Datenschutz</Link>
             <Link href="/barrierefreiheit">Barrierefreiheit</Link>
