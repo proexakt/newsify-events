@@ -1,0 +1,69 @@
+.button {
+    position: fixed;
+    z-index: 100;
+    right: 20px;
+    bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    padding: 0;
+    border: 2px solid var(--color-newsify-red);
+    border-radius: 12px;
+    background-color: var(--color-newsify-blue);
+    color: var(--color-background);
+    font-family: var(--font-title);
+    font-size: 25px;
+    font-weight: 600;
+    line-height: 1;
+    cursor: pointer;
+    box-shadow: 0 5px 16px var(--color-black-22);
+    transition:
+        background-color 180ms ease,
+        transform 180ms ease;
+    animation: erscheinen 180ms ease-out;
+}
+
+.button > svg {
+    width: 16px;
+    fill: var(--color-background);
+}
+
+.button:hover {
+    background-color: var(--color-newsify-red);
+    transform: translateY(-3px);
+}
+
+.button:focus-visible {
+    outline: 3px solid var(--color-newsify-blue);
+    outline-offset: 3px;
+}
+
+@keyframes erscheinen {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 600px) {
+    .button {
+        right: 14px;
+        bottom: 14px;
+        width: 44px;
+        height: 44px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .button {
+        animation: none;
+        transition: none;
+    }
+}

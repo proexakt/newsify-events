@@ -1,0 +1,96 @@
+.calendar {
+    position: relative;
+    width: fit-content;
+    margin-top: 24px;
+    color: var(--color-text-secondary);
+    font-family:
+        Raleway,
+        HelveticaNeue,
+        "Helvetica Neue",
+        Helvetica,
+        Arial,
+        sans-serif;
+}
+
+.trigger {
+    display: flex;
+    min-height: 40px;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 14px;
+    border: 1px solid var(--color-border-calendar-export);
+    background: var(--color-background);
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+    list-style: none;
+    text-transform: uppercase;
+}
+
+.trigger::-webkit-details-marker {
+    display: none;
+}
+
+.trigger::after {
+    content: "";
+    width: 7px;
+    height: 7px;
+    margin-left: 4px;
+    border-right: 1px solid currentcolor;
+    border-bottom: 1px solid currentcolor;
+    transform: rotate(45deg) translateY(-2px);
+}
+
+.calendar[open] .trigger::after {
+    transform: rotate(225deg) translate(-2px, -1px);
+}
+
+.icon {
+    width: 20px;
+    height: 20px;
+    color: var(--color-calendar-export-icon);
+}
+
+.icon svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    fill: none;
+    stroke: currentcolor;
+    stroke-width: 1.4;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.menu {
+    position: absolute;
+    top: calc(100% + 4px);
+    left: 0;
+    z-index: 10;
+    display: grid;
+    width: max-content;
+    min-width: 100%;
+    padding: 6px 0;
+    border: 1px solid var(--color-border-neutral);
+    background: var(--color-background);
+    box-shadow: 0 8px 20px var(--color-black-14);
+}
+
+.menu a {
+    padding: 9px 14px;
+    color: var(--color-text-secondary);
+    font-size: 14px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.menu a:hover,
+.menu a:focus-visible {
+    color: var(--color-background);
+    background: var(--color-newsify-blue);
+}
+
+.trigger:focus-visible {
+    outline: 3px solid var(--color-focus-blue-30);
+    outline-offset: 3px;
+}

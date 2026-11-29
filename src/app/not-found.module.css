@@ -1,0 +1,105 @@
+.main {
+    width: min(720px, 90%);
+    min-height: 55vh;
+    margin: 64px auto 80px;
+    color: var(--color-text-secondary);
+    text-align: center;
+}
+
+.imageWrapper {
+    position: relative;
+    width: fit-content;
+    margin: 0 auto;
+}
+
+.image {
+    display: block;
+    width: clamp(130px, 22vw, 220px);
+    height: auto;
+    transform: rotate(-6deg);
+}
+
+.questionMark {
+    position: absolute;
+    top: -12px;
+    right: -28px;
+    display: grid;
+    width: 58px;
+    height: 58px;
+    place-items: center;
+    border-radius: 50%;
+    color: var(--color-background);
+    background: var(--color-newsify-red);
+    font-family: exo-soft, sans-serif;
+    font-size: 38px;
+    font-weight: 700;
+    box-shadow: 0 6px 15px var(--color-black-18);
+    transform: rotate(9deg);
+}
+
+.code {
+    margin: 16px 0 0;
+    color: var(--color-newsify-red);
+    font-family: exo-soft, sans-serif;
+    font-size: clamp(52px, 10vw, 88px);
+    font-weight: 300;
+    line-height: 1;
+}
+
+.main h1 {
+    margin: 14px 0;
+    color: var(--color-newsify-blue);
+    font-family: exo-soft, sans-serif;
+    font-size: clamp(30px, 5vw, 46px);
+    font-weight: 400;
+    line-height: 1.15;
+}
+
+.text {
+    max-width: 580px;
+    margin: 0 auto;
+    font-size: 18px;
+    line-height: 1.65;
+}
+
+.link {
+    display: inline-flex;
+    min-height: 46px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+    padding: 11px 20px;
+    border: 2px solid var(--color-newsify-red);
+    border-radius: 16px;
+    color: var(--color-newsify-blue);
+    background: var(--color-background);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.link:hover {
+    color: var(--color-background);
+    background: var(--color-newsify-red);
+}
+
+.link:focus-visible {
+    outline: 3px solid var(--color-focus-red-25);
+    outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+    .main {
+        margin-top: 44px;
+    }
+
+    .questionMark {
+        right: -18px;
+        width: 48px;
+        height: 48px;
+        font-size: 31px;
+    }
+
+    .text {
+        font-size: 16px;
+    }
+}

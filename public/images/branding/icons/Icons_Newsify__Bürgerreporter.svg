@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Ebene_2" data-name="Ebene 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1859.85 1847.03">
+  <path d="M1859.85,1847.03l-219.85-529.93c75.21-138.68,114.97-299.48,107.29-469.21C1725.18,357.66,1316.34-21.56,834.07.95,351.8,23.41-21.23,439.06.94,929.29c22.11,490.23,430.94,869.45,913.22,846.94,166.35-7.73,319.7-62.32,448.3-150.54l497.39,221.34h0Z" style="fill: #1c5a95;"/>
+  <g>
+    <g>
+      <line x1="518.4" y1="801.4" x2="1227.88" y2="801.4" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 50px;"/>
+      <g>
+        <path d="M707.26,801.4v-80.83c0-49.69,40.28-89.97,89.97-89.97h151.81c49.69,0,89.97,40.28,89.97,89.97v80.83" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 50px;"/>
+        <circle cx="873.14" cy="469.66" r="88.68" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 50px;"/>
+      </g>
+    </g>
+    <g>
+      <g>
+        <circle cx="1128.7" cy="1005.84" r="86.41" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 50px;"/>
+        <path d="M955.63,1327.35v-33.94c0-62.23,54.11-112.68,120.85-112.68h104.44c66.74,0,120.85,50.44,120.85,112.68v33.94" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 50px;"/>
+      </g>
+      <g>
+        <circle cx="617.58" cy="1005.84" r="86.41" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 50px;"/>
+        <path d="M444.5,1327.35v-33.94c0-62.23,54.11-112.68,120.85-112.68h104.44c66.74,0,120.85,50.44,120.85,112.68v33.94" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 50px;"/>
+      </g>
+    </g>
+  </g>
+</svg>

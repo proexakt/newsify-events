@@ -1,0 +1,43 @@
+.main {
+    width: min(760px, 90%);
+    margin: 38px auto 64px;
+    color: var(--color-text);
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.main h1,
+.main h2 {
+    color: var(--color-newsify-blue);
+    font-family: var(--font-title);
+    line-height: 1.2;
+}
+
+.main h1 {
+    font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.main h2 {
+    font-size: clamp(1.35rem, 3vw, 1.75rem);
+}
+
+.main section {
+    margin-block: 2rem;
+}
+
+.main li + li {
+    margin-top: 0.5rem;
+}
+
+.main address {
+    font-style: normal;
+}
+
+.main a {
+    text-decoration: underline;
+}
+
+.main a:focus-visible {
+    outline: 2px solid var(--color-newsify-blue);
+    outline-offset: 3px;
+}

@@ -1,0 +1,25 @@
+.linkButton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 24px;
+    border: 2px solid var(--color-newsify-red);
+    border-radius: 15px;
+    background-color: var(--color-newsify-blue);
+    color: var(--color-background);
+    font-family: var(--font-title);
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1;
+    transition: background-color 200ms ease;
+}
+
+.linkButton:hover {
+    background-color: var(--color-newsify-red);
+  }
+  
+  .linkButton:focus-visible {
+    background-color: var(--color-newsify-red);
+    outline: 3px solid var(--color-newsify-red);
+    outline-offset: 3px;
+  }

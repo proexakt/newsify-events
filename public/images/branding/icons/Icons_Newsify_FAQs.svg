@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Ebene_2" data-name="Ebene 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1859.85 1847.03">
+  <path d="M1859.85,1847.03l-219.85-529.93c75.21-138.68,114.97-299.48,107.29-469.21C1725.18,357.66,1316.34-21.56,834.07.95,351.8,23.41-21.23,439.06.94,929.29c22.11,490.23,430.94,869.45,913.22,846.94,166.35-7.73,319.7-62.32,448.3-150.54l497.39,221.34h0Z" style="fill: #1c5a95;"/>
+  <g>
+    <path d="M1363.75,1072.64c2.51,4.27,5.76,8.17,9.29,11.79,12.82,12.72,30.46,20.62,49.87,20.62s37.06-7.89,49.87-20.62c12.72-12.82,20.62-30.37,20.62-49.87,0-38.91-31.58-70.49-70.49-70.49-19.41,0-37.06-7.89-49.87-20.62-12.72-12.82-20.62-30.37-20.62-49.87s7.89-37.06,20.62-49.87c12.82-12.72,30.46-20.62,49.87-20.62,24.89,0,46.81,12.91,59.16,32.41" style="fill: none; stroke: #f6f6f6; stroke-linecap: round; stroke-linejoin: round; stroke-width: 70px;"/>
+    <g>
+      <line x1="726.14" y1="721.95" x2="600.64" y2="1105.42" style="fill: none; stroke: #f6f6f6; stroke-linecap: round; stroke-linejoin: round; stroke-width: 70px;"/>
+      <line x1="735.79" y1="721.29" x2="861.29" y2="1104.76" style="fill: none; stroke: #f6f6f6; stroke-linecap: round; stroke-linejoin: round; stroke-width: 70px;"/>
+      <line x1="634.81" y1="1034.3" x2="819.57" y2="1034.3" style="fill: none; stroke: #f6f6f6; stroke-linecap: round; stroke-linejoin: round; stroke-width: 70px;"/>
+    </g>
+    <g>
+      <line x1="366.45" y1="719.23" x2="366.45" y2="1108.28" style="fill: none; stroke: #f6f6f6; stroke-linecap: round; stroke-linejoin: round; stroke-width: 70px;"/>
+      <line x1="564.21" y1="719.73" x2="368.03" y2="719.73" style="fill: none; stroke: #f6f6f6; stroke-linecap: round; stroke-linejoin: round; stroke-width: 70px;"/>
+    </g>
+    <line x1="464.08" y1="901.94" x2="370.82" y2="901.94" style="fill: none; stroke: #f6f6f6; stroke-linecap: round; stroke-linejoin: round; stroke-width: 70px;"/>
+    <g>
+      <ellipse cx="1096.57" cy="912.36" rx="140.99" ry="199.4" style="fill: none; stroke: #f6f6f6; stroke-linecap: round; stroke-linejoin: round; stroke-width: 70px;"/>
+      <line x1="1121.67" y1="1003" x2="1269.48" y2="1134.08" style="fill: none; stroke: #f6f6f6; stroke-linecap: round; stroke-linejoin: round; stroke-width: 70px;"/>
+    </g>
+  </g>
+</svg>

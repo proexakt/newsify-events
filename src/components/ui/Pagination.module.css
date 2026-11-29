@@ -1,0 +1,47 @@
+.list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.entry {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.list a,
+.active {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 40px;
+    min-height: 40px;
+    padding: 8px 12px;
+    border: 1px solid var(--color-newsify-blue);
+    border-radius: 5px;
+    color: var(--color-newsify-blue);
+    font-family: var(--font-title);
+    text-decoration: none;
+}
+
+.list a:hover,
+.active {
+    border-color: var(--color-newsify-red);
+    background: var(--color-newsify-red);
+    color: var(--color-background);
+}
+
+.list a:focus-visible {
+    outline: 3px solid var(--color-newsify-red);
+    outline-offset: 3px;
+}
+
+.ellipsis {
+    padding: 0 3px;
+}

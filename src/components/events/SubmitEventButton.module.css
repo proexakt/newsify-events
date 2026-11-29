@@ -1,0 +1,55 @@
+.button {
+    position: static;
+
+    display: flex;
+    width: 200px;
+    min-height: 76px;
+    padding: 10px;
+    align-items: center;
+    justify-content: center;
+
+    border: 0;
+    border-radius: 15px;
+    color: var(--color-background);
+    background: var(--color-newsify-red);
+
+    font-family: Roboto, sans-serif;
+    font-size: 26px;
+    font-weight: 500;
+    line-height: 26px;
+    text-align: center;
+    text-decoration: none;
+}
+
+.button:focus-visible {
+    outline: 3px solid var(--color-focus-red-35);
+    outline-offset: 4px;
+}
+
+@media (max-width: 900px) {
+    .button {
+        width: 160px;
+        min-height: 61px;
+        padding: 8px;
+        border-radius: 12px;
+        font-size: 21px;
+        line-height: 21px;
+    }
+}
+
+@media (min-width: 1440px) {
+    .button {
+        position: fixed;
+        right: 20px;
+        bottom: 20px;
+        z-index: 100;
+    }
+}
+
+@media (max-width: 1440px) {
+    .button {
+        margin-right: 0;
+        margin-left: auto;
+    }
+}
+

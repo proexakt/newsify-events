@@ -1,0 +1,269 @@
+.calendar {
+    width: 100%;
+    margin-top: 24px;
+    color: var(--color-text-strong);
+    font-family:
+        Raleway,
+        HelveticaNeue,
+        "Helvetica Neue",
+        Helvetica,
+        Arial,
+        sans-serif;
+}
+
+/* Monatsnavigation */
+
+.navigation {
+    display: flex;
+    min-height: 58px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.month {
+    margin: 0;
+    padding: 10px;
+    color: var(--color-text-strong);
+    font: inherit;
+    font-size: 22px;
+    font-weight: 400;
+    text-transform: capitalize;
+}
+
+.navigationActions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.navigationButton,
+.todayButton {
+    display: grid;
+    min-width: 38px;
+    height: 38px;
+    place-items: center;
+    border: 1px solid var(--color-border-subtle);
+    color: var(--color-text-secondary);
+    background: var(--color-background);
+    text-decoration: none;
+}
+
+.navigationButton {
+    font-size: 26px;
+    line-height: 1;
+}
+
+.todayButton {
+    padding: 0 16px;
+    font-size: 13px;
+}
+
+.navigationButton:hover,
+.todayButton:hover {
+    border-color: var(--color-newsify-icon-blue);
+    color: var(--color-newsify-icon-blue);
+}
+
+.navigationButton:focus-visible,
+.todayButton:focus-visible {
+    z-index: 2;
+    outline: 3px solid var(--color-focus-blue-30);
+    outline-offset: 2px;
+}
+
+/* Desktopkalender */
+
+.desktopCalendar {
+    display: block;
+    width: 100%;
+}
+
+.weekdays {
+    display: grid;
+    grid-template-columns:
+        repeat(7, minmax(0, 1fr));
+    min-height: 41px;
+    border-top: 1px solid var(--color-border-subtle);
+    border-left: 1px solid var(--color-border-subtle);
+    background: var(--color-background);
+}
+
+.weekdays div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-right: 1px solid var(--color-border-subtle);
+    border-bottom: 1px solid var(--color-border-subtle);
+    font-size: 14px;
+}
+
+.weeks {
+    display: grid;
+    width: 100%;
+}
+
+.week {
+    position: relative;
+    display: grid;
+    grid-template-columns:
+        repeat(7, minmax(0, 1fr));
+    width: 100%;
+    background: var(--color-background);
+}
+
+/* Kalendertage */
+
+.day {
+    z-index: 0;
+    min-width: 0;
+    padding: 10px;
+    border-right: 1px solid var(--color-border-subtle);
+    border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.day:first-of-type {
+    border-left: 1px solid var(--color-border-subtle);
+}
+
+.day time {
+    display: grid;
+    width: 26px;
+    height: 26px;
+    margin-left: auto;
+    place-items: center;
+    color: var(--color-text-secondary);
+    font-size: 13px;
+    line-height: 1;
+}
+
+.outsideMonth {
+    background: var(--color-surface-off-white);
+}
+
+.outsideMonth time {
+    color: var(--color-text-muted-accessible);
+}
+
+.today time {
+    border: 1px solid var(--color-border-calendar-today);
+    border-radius: 50%;
+    color: var(--color-text-strong);
+    background: var(--color-background);
+}
+
+/* Veranstaltungen */
+
+.event {
+    z-index: 1;
+    align-self: center;
+    min-width: 0;
+    height: 24px;
+    margin: 2px;
+    padding: 3px 6px;
+    overflow: hidden;
+    color: var(--calendar-event-text, var(--color-background));
+    background: var(--calendar-event-color);
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 18px;
+    text-decoration: none;
+}
+
+.eventStart {
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+}
+
+.eventContinuationStart {
+    margin-left: 0;
+    border-left: 0;
+    border-radius: 0;
+}
+
+.eventEnd {
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+}
+
+.eventContinuationEnd {
+    margin-right: 0;
+    border-right: 0;
+    border-radius: 0;
+}
+
+.eventText {
+    display: block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.event:hover {
+    text-decoration: underline;
+}
+
+.event:focus-visible {
+    z-index: 2;
+    outline: 3px solid var(--color-focus-blue-30);
+    outline-offset: 2px;
+}
+
+/* Minikalender */
+
+@media (max-width: 900px) {
+    .desktopCalendar {
+        display: none;
+    }
+
+    .navigation {
+        min-height: 52px;
+    }
+
+    .month {
+        padding-left: 0;
+        font-size: clamp(24px, 6vw, 32px);
+    }
+
+    .navigationButton {
+        border: 0;
+        font-size: 34px;
+    }
+
+    .todayButton {
+        display: none;
+    }
+}
+
+@media (max-width: 600px) {
+    .calendar {
+        margin-top: 18px;
+    }
+
+    .navigation {
+        gap: 10px;
+    }
+
+    .month {
+        font-size: clamp(22px, 7vw, 30px);
+    }
+
+    .navigationActions {
+        gap: 4px;
+    }
+
+    .navigationButton {
+        min-width: 34px;
+        height: 34px;
+        font-size: 32px;
+    }
+}
+
+.visuallyHidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}

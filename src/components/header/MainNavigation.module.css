@@ -1,0 +1,189 @@
+.navigation {
+    width: 100%;
+    min-height: var(--header-navigation-height);
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    overflow: visible;
+    position: absolute;
+    top: var(--header-top-height);
+    background-color: var(--color-background);
+    left: 0;
+    z-index: 1;
+    transition:
+        min-height 200ms ease,
+        top 200ms ease;
+}
+
+.scrollArea {
+    overflow: visible;
+    width: 100%;
+}
+
+.menuList {
+    min-height: var(--header-navigation-height);
+    width: max-content;
+    min-width: 100%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: safe center;
+    flex-shrink: 0;
+    gap: var(--header-navigation-gap);
+    margin: 0;
+    padding: 0 16px;
+    list-style: none;
+    transition:
+        min-height 200ms ease,
+        top 200ms ease;
+}
+
+.menuItem {
+    min-height: var(--header-navigation-height);
+    position: relative;
+    flex: 0 0 auto;
+    padding: 0 5px;
+    transition:
+        min-height 200ms ease,
+        top 200ms ease;
+}
+
+.menuLink {
+    min-height: var(--header-navigation-height);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-text);
+    font-family: var(--font-title);
+    transition:
+        min-height 200ms ease,
+        top 200ms ease;
+}
+
+.menuIcon {
+    display: block;
+    width: var(--header-icon-size);
+    height: var(--header-icon-size);
+    transition:
+        width 200ms ease,
+        height 200ms ease;
+}
+
+.menuLabel {
+    font-size: var(--header-label-size);
+    transition: font-size 200ms ease;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.subMenu {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    min-width: 190px;
+    margin: 0;
+    padding: 8px 0;
+    list-style: none;
+    background-color: var(--color-background);
+    box-shadow: 0 4px 12px var(--color-black-18);
+    z-index: 100;
+}
+
+.subMenu[hidden] {
+    display: none;
+}
+
+.subMenuLink {
+    display: block;
+    padding: 10px 16px;
+    color: var(--color-text);
+    font-family: var(--font-title);
+    font-size: 15px;
+    white-space: nowrap;
+}
+
+.subMenuLink:hover,
+.subMenuLink:focus-visible {
+    color: var(--color-newsify-icon-blue);
+    background-color: var(--color-navigation-background);
+}
+
+.subMenuToggle {
+    padding: 0 4px;
+    border: 0;
+    border-radius: 4px;
+    background: transparent;
+    cursor: pointer;
+}
+
+.subMenuToggle:hover,
+.subMenuToggle[aria-expanded="true"] {
+    color: var(--color-newsify-blue);
+}
+
+.subMenuToggle:focus-visible {
+    outline: 2px solid var(--color-newsify-blue);
+    outline-offset: 2px;
+}
+
+.toggleLabel {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.chevron {
+    width: 7px;
+    height: 7px;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: translateY(-2px) rotate(45deg);
+}
+
+.subMenuToggle[aria-expanded="true"] .chevron {
+    transform: translateY(2px) rotate(225deg);
+}
+
+.menuItem.active>.menuLink {
+    color: var(--color-newsify-red);
+}
+
+.subMenuLink.activeSubMenu {
+    color: var(--color-newsify-red);
+    background: var(--color-navigation-background);
+}
+
+@media (max-width: 1400px) {
+    .navigation {
+        position: static;
+        overflow-x: visible;
+        overflow-y: visible;
+        background-color: var(--color-background);
+        padding-top: 10px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .navigation {
+        position: static;
+        overflow-x: auto;
+        overflow-y: hidden;
+    }
+
+    .locationItem {
+        display: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .navigation,
+    .menuList,
+    .menuItem,
+    .menuLink,
+    .menuIcon,
+    .menuLabel {
+        transition: none;
+    }
+}

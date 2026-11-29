@@ -1,0 +1,215 @@
+.main {
+    width: min(1120px, 90%);
+    min-height: 50vh;
+    margin: 38px auto 64px;
+}
+
+.back {
+    display: inline-flex;
+    min-height: 40px;
+    align-items: center;
+    justify-content: center;
+    padding: 7px 14px;
+    border: 2px solid var(--color-newsify-red);
+    border-radius: 16px;
+    color: var(--color-back-link-text);
+    background: var(--color-background);
+    font-family:
+        Raleway,
+        HelveticaNeue,
+        "Helvetica Neue",
+        Helvetica,
+        Arial,
+        sans-serif;
+    font-size: 15px;
+    line-height: 1;
+    text-decoration: none;
+}
+
+.back:hover {
+    color: var(--color-background);
+    background: var(--color-newsify-red);
+}
+
+.back:focus-visible {
+    outline: 3px solid var(--color-focus-red-25);
+    outline-offset: 3px;
+}
+
+.title {
+    margin: 24px 0 0;
+    color: var(--color-newsify-blue);
+    font-family: exo-soft, sans-serif;
+    font-size: clamp(34px, 4vw, 50px);
+    font-weight: 300;
+    line-height: 1.15;
+    overflow-wrap: anywhere;
+}
+
+.content {
+    max-width: 760px;
+    margin-top: 52px;
+    color: var(--color-text-secondary);
+    font-family:
+        Raleway,
+        HelveticaNeue,
+        "Helvetica Neue",
+        Helvetica,
+        Arial,
+        sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+    overflow-wrap: anywhere;
+}
+
+.content> :first-child {
+    margin-top: 0;
+}
+
+.content> :last-child {
+    margin-bottom: 0;
+}
+
+.content p {
+    margin: 0 0 1.25em;
+}
+
+.content h2,
+.content h3,
+.content h4,
+.content h5,
+.content h6 {
+    margin: 1.5em 0 0.65em;
+    color: var(--color-newsify-blue);
+    font-family: exo-soft, sans-serif;
+    font-weight: 400;
+    line-height: 1.25;
+}
+
+.content h2 {
+    font-size: 30px;
+}
+
+.content h3 {
+    font-size: 25px;
+}
+
+.content h4 {
+    font-size: 21px;
+}
+
+.content ul,
+.content ol {
+    margin: 0 0 1.25em;
+    padding-left: 1.5em;
+}
+
+.content li {
+    margin-bottom: 0.4em;
+}
+
+.content a {
+    color: var(--color-newsify-blue);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.content a:hover {
+    color: var(--color-newsify-red);
+}
+
+.content a:focus-visible {
+    outline: 3px solid var(--color-focus-blue-30);
+    outline-offset: 3px;
+}
+
+.content img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.content figure {
+    max-width: 100%;
+    margin: 1.5em 0;
+}
+
+.content figcaption {
+    margin-top: 8px;
+    color: var(--color-text-caption);
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.content blockquote {
+    margin: 1.5em 0;
+    padding: 4px 0 4px 20px;
+    border-left: 4px solid var(--color-newsify-red);
+}
+
+.content :global(.wp-block-columns) {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+    margin-bottom: 1.5em;
+}
+
+.content :global(.wp-block-column) {
+    min-width: 0;
+    flex: 1 1 0;
+}
+
+.content :global(.has-text-align-center) {
+    text-align: center;
+}
+
+.content :global(.has-text-align-right) {
+    text-align: right;
+}
+
+.content :global(.has-text-align-left) {
+    text-align: left;
+}
+
+.content :global(.has-background) {
+    padding: 20px;
+}
+
+@media (max-width: 900px) {
+    .main {
+        margin-top: 28px;
+    }
+}
+
+@media (max-width: 600px) {
+    .main {
+        width: min(100% - 32px, 1120px);
+        margin-top: 24px;
+        margin-bottom: 48px;
+    }
+
+    .title {
+        margin-top: 20px;
+        font-size: clamp(30px, 9vw, 40px);
+    }
+
+    .content {
+        margin-top: 40px;
+    }
+
+    .content h2 {
+        font-size: 26px;
+    }
+
+    .content h3 {
+        font-size: 23px;
+    }
+
+    .content :global(.wp-block-columns) {
+        flex-direction: column;
+    }
+
+    .content :global(.wp-block-column) {
+        width: 100%;
+    }
+}
