@@ -1,5 +1,5 @@
 .main {
-    width: min(760px, 90%);
+    width: min(1200px, 90%);
     margin: 38px auto 64px;
     color: var(--color-text);
     line-height: 1.6;
