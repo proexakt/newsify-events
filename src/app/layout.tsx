@@ -61,9 +61,7 @@ type RootLayoutProps = {
   children: ReactNode;
 };
 
-export default function RootLayout({
-  children,
-}: RootLayoutProps) {
+export default function RootLayout({ children }: RootLayoutProps) {
   return (
     <html lang="de" className={blockD.variable}>
       <head>
@@ -79,9 +77,45 @@ export default function RootLayout({
           crossOrigin="anonymous"
         />
 
-        <link
-          rel="stylesheet"
-          href="https://use.typekit.net/crq0oqs.css"
+        <link rel="stylesheet" href="https://use.typekit.net/crq0oqs.css" />
+
+        <script async
+          src="https://cloud.ccm19.de/app.js?apiKey=b72d3697ef19eeb57d294f998329b353a4b8f677ea7d6937&amp;domain=6a92c10900fff96156071212"
+        ></script>
+
+        <script
+          type="text/javascript"
+          dangerouslySetInnerHTML={{
+            __html: `
+              var _paq = window._paq = window._paq || [];
+              _paq.push(['setSiteId', '5']);
+              _paq.push(['setTrackerUrl', 'https://stats.proexakt.de/matomo/matomo.php']);
+              _paq.push(['enableLinkTracking']);
+              _paq.push(['trackPageView']);
+              (function() {
+                var u = 'https://stats.proexakt.de/matomo/';
+                var d = document, g = d.createElement('script'), s = d.getElementsByTagName('script')[0];
+                g.async = true; g.src = u + 'matomo.js'; s.parentNode.insertBefore(g, s);
+              })();
+            `,
+          }}
+          data-ccm-loader-group="matomo"
+        />
+
+        <script
+          async
+          src="https://www.googletagmanager.com/gtag/js?id=GTM-TTJVTXCQ"
+          data-ccm-loader-group="google-analytics"
+        />
+        <script
+          data-ccm-loader-group="google-analytics"
+          dangerouslySetInnerHTML={{
+            __html: `
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              gtag('js', new Date());
+            `,
+          }}
         />
       </head>
 
