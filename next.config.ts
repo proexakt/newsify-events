@@ -1,10 +1,10 @@
 import type { NextConfig } from "next";
 
-const wordpressUrl = process.env.NEXT_PUBLIC_WORDPRESS_URL;
+const wordpressUrl = process.env.NEWSIFY_EVENTS_API_URL;
 
 if (!wordpressUrl) {
   throw new Error(
-    "Die Umgebungsvariable NEXT_PUBLIC_WORDPRESS_URL ist nicht gesetzt."
+    "Die Umgebungsvariable NEWSIFY_EVENTS_API_URL ist nicht gesetzt."
   );
 }
 
